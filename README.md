@@ -70,9 +70,7 @@ Before starting, ensure that the following tools are installed on your PC:
     - Outdated Pip: Update `pip` if needed: pip install --upgrade pip
 
 #### Contact:
-    For any questions or issues, feel free to reach out to the project maintainer:
-        - Email: muzankibu977@gmail.com 
-        - Girhub Repo: https://github.com/muzankibu977/RAG_Chatbot
+For questions, bug reports or suggestions, please open an issue on [GitHub Issues](https://github.com/ctrl8BySihab/RAG-Chatbot-for-Bank-CSR/issues).
 
 #### License:
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
