@@ -74,4 +74,8 @@ Before starting, ensure that the following tools are installed on your PC:
         - Email: muzankibu977@gmail.com 
         - Girhub Repo: https://github.com/muzankibu977/RAG_Chatbot
 
+#### License:
+    This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+    Copyright (c) 2025 Nafis Anzum, Suhana Islam, Sihab Mahmud, Soleman Hossain
+
 ### Thank you for using the **Bank Customer Service Chatbot**! We hope this tool helps streamline customer support and enhances user experience.
